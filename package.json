@@ -1,0 +1,27 @@
+{
+  "name": "desktop-folder-app",
+  "version": "1.0.0",
+  "description": "Mobile-style desktop folder organizer for Windows",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win",
+    "pack": "electron-builder --dir"
+  },
+  "author": "YuccaFest",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.9.1"
+  },
+  "build": {
+    "appId": "com.yuccafest.desktop-folder",
+    "productName": "Desktop Folders",
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    }
+  }
+}
